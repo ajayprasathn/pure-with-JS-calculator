@@ -3,7 +3,7 @@ body {
   justify-content: center;
   align-items: center;
   height: 100vh;
-  background-image: url(/OIP.jpg);
+  background-image: url(./image/OIP.jpg);
   background-size: cover;
   background-position: center;
   font-family: 'Segoe UI', sans-serif;
@@ -96,3 +96,4 @@ button:hover {
 .clear:hover {
   background: linear-gradient(to bottom, #ef4444, #dc2626);
 }
+
